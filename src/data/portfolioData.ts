@@ -571,33 +571,33 @@ export const JOURNEY: JourneyMilestone[] = [
 export const CERTIFICATIONS: CertificationItem[] = [
   {
     title: "1st Place Winner — AI Fusion Challenge Hackathon 2026",
-    issuer: "AI Fusion Technical Competition",
+    issuer: "Departmenrt of AIML",
     year: "2026",
     type: "Competitive Hackathon Award",
-    linkText: "Credential / Verification Available",
+    linkText: "",
     status: "1st Place"
   },
   {
     title: "4th Place Award — IEEE Winter of Projects 2025",
-    issuer: "IEEE Technical Society",
+    issuer: "IEEE BMSIT",
     year: "2025",
-    type: "IEEE Technical Recognition",
+    type: "IEEE Winter of Projects",
     linkText: "AI Chess Rival Project Citation",
     status: "4th Place"
   },
   {
-    title: "Student Placement Coordinator Leadership Appointment",
-    issuer: "BMSIT Department of Training & Placement",
-    year: "2025 - 2026",
-    type: "Institutional Leadership",
-    linkText: "BMSIT Batch 2026 Placement Cell",
+    title: "Student Placement Coordinator",
+    issuer: "Placement Cell",
+    year: "2024 - present",
+    type: "Leadership",
+    linkText: "2028 Batch Placement Cell",
     status: "Active"
   },
   {
-    title: "Core Member — BMSIT Entrepreneurship Cell (E-Cell)",
+    title: "Core Member - Entrepreneurship Cell (E-Cell)",
     issuer: "BMS Institute of Technology & Management",
     year: "2024 - Present",
-    type: "Student Organization Core",
+    type: "Student Organization",
     linkText: "BMSIT E-Cell Innovation Board",
     status: "Active"
   }
